@@ -4,7 +4,7 @@ from engine import compute_metrics, verify_claims, main
 
 SAMPLE = {"pairs": [[1, 2], [2, 4], [3, 6]]}
 SECOND = {"observed": {"slope": 2}, "claims": {"slope": {"value": 2, "tolerance": 0}}}
-EX = Path(__file__).resolve().parents[1] / "examples"
+EX = Path(__file__).resolve().parent / "examples"
 
 
 def benchmark():

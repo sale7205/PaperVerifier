@@ -34,7 +34,7 @@ The example uses 44 pairs from F. J. Anscombe’s [*Graphs in Statistical Analys
 | III | 0.499727 | 3.002455 | 0.666324 |
 | IV | 0.499909 | 3.001727 | 0.666707 |
 
-**24 of 24 checks met their declared tolerances.** Each series contributes its size, two means, slope, intercept and R². A deliberately altered slope of 0.75 failed. The [comparison plan](examples/plan.json) specifies the project’s own absolute tolerances, including 0.001 for R² and 0.01 for the intercept.
+**24 of 24 checks met their declared tolerances.** Each series contributes its size, two means, slope, intercept and R². A deliberately altered slope of 0.75 failed. The [comparison plan](plugin/examples/plan.json) specifies the project’s own absolute tolerances, including 0.001 for R² and 0.01 for the intercept.
 
 Agreement on these summaries says little about the shapes of the data. Inspect the plots before treating any line as a good model.
 
@@ -45,7 +45,7 @@ The benchmark checks deterministic behavior. It does not measure model accuracy.
 ## CLI
 
 ```sh
-./run examples/quartet.csv examples/plan.json
+./run plugin/examples/quartet.csv plugin/examples/plan.json
 ```
 
 For another paper, supply a UTF-8 CSV and a JSON plan with a source and named runs. Each run pairs two columns with a method and claims. A claim has a numeric value and an absolute tolerance. A missing metric fails verification. An optional SHA-256 digest pins the input bytes.
