@@ -1,0 +1,138 @@
+{
+  "source": "F. J. Anscombe (1973), Graphs in Statistical Analysis, https://doi.org/10.1080/00031305.1973.10478966",
+  "sha256": "881cd9b7b59e1a609c532f63dbe834eac0afd166d1618ffae9fb74502aea51e0",
+  "runs": {
+    "1": {
+      "columns": [
+        "x",
+        "y1"
+      ],
+      "method": "ols",
+      "claims": {
+        "n": {
+          "value": 11,
+          "tolerance": 0
+        },
+        "x_mean": {
+          "value": 9,
+          "tolerance": 0
+        },
+        "y_mean": {
+          "value": 7.5,
+          "tolerance": 0.001
+        },
+        "slope": {
+          "value": 0.5,
+          "tolerance": 0.001
+        },
+        "intercept": {
+          "value": 3,
+          "tolerance": 0.01
+        },
+        "r_squared": {
+          "value": 0.667,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "2": {
+      "columns": [
+        "x",
+        "y2"
+      ],
+      "method": "ols",
+      "claims": {
+        "n": {
+          "value": 11,
+          "tolerance": 0
+        },
+        "x_mean": {
+          "value": 9,
+          "tolerance": 0
+        },
+        "y_mean": {
+          "value": 7.5,
+          "tolerance": 0.001
+        },
+        "slope": {
+          "value": 0.5,
+          "tolerance": 0.001
+        },
+        "intercept": {
+          "value": 3,
+          "tolerance": 0.01
+        },
+        "r_squared": {
+          "value": 0.667,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "3": {
+      "columns": [
+        "x",
+        "y3"
+      ],
+      "method": "ols",
+      "claims": {
+        "n": {
+          "value": 11,
+          "tolerance": 0
+        },
+        "x_mean": {
+          "value": 9,
+          "tolerance": 0
+        },
+        "y_mean": {
+          "value": 7.5,
+          "tolerance": 0.001
+        },
+        "slope": {
+          "value": 0.5,
+          "tolerance": 0.001
+        },
+        "intercept": {
+          "value": 3,
+          "tolerance": 0.01
+        },
+        "r_squared": {
+          "value": 0.667,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "4": {
+      "columns": [
+        "x4",
+        "y4"
+      ],
+      "method": "ols",
+      "claims": {
+        "n": {
+          "value": 11,
+          "tolerance": 0
+        },
+        "x_mean": {
+          "value": 9,
+          "tolerance": 0
+        },
+        "y_mean": {
+          "value": 7.5,
+          "tolerance": 0.001
+        },
+        "slope": {
+          "value": 0.5,
+          "tolerance": 0.001
+        },
+        "intercept": {
+          "value": 3,
+          "tolerance": 0.01
+        },
+        "r_squared": {
+          "value": 0.667,
+          "tolerance": 0.001
+        }
+      }
+    }
+  }
+}

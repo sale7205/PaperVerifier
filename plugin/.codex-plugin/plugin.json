@@ -1,0 +1,13 @@
+{
+  "name": "paper-verifier",
+  "version": "0.1.0",
+  "description": "PaperVerifier local analysis toolkit",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "PaperVerifier",
+    "shortDescription": "Run PaperVerifier analysis locally",
+    "category": "Developer Tools"
+  }
+}

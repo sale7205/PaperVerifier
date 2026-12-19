@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="220" viewBox="0 0 1120 220">
+<title>PaperVerifier — Recompute published statistics</title>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#273d53"/></pattern></defs>
+<rect width="1120" height="220" rx="16" fill="#0b1624"/>
+<rect x="570" width="540" height="220" fill="url(#grid)"/>
+<g font-family="system-ui,sans-serif"><text x="48" y="106" fill="#f4f8ff" font-size="55" font-weight="750" letter-spacing="-3">Paper<tspan fill="#84caff">Verifier</tspan></text>
+<text x="52" y="154" font-size="24" fill="#bdcfe3">Recompute published statistics</text></g>
+<rect x="690" y="31" width="372" height="158" rx="14" fill="#112236" stroke="#334861"/>
+<circle cx="722" cy="67" r="4" fill="#bed0e1"/><text xml:space="preserve" x="748" y="74" font-size="22" font-family="monospace" fill="#bed0e1">series          4</text>
+<circle cx="722" cy="110" r="4" fill="#bed0e1"/><text xml:space="preserve" x="748" y="117" font-size="22" font-family="monospace" fill="#bed0e1">pairs          44</text>
+<circle cx="722" cy="153" r="4" fill="#84caff"/><text xml:space="preserve" x="748" y="160" font-size="22" font-family="monospace" fill="#84caff">checks      24/24</text>
+</svg>

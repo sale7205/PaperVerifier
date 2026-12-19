@@ -1,0 +1,27 @@
+{
+  "matches": 24,
+  "coefficients": {
+    "1": {
+      "slope": 0.500091,
+      "intercept": 3.000091,
+      "r_squared": 0.666542
+    },
+    "2": {
+      "slope": 0.5,
+      "intercept": 3.000909,
+      "r_squared": 0.666242
+    },
+    "3": {
+      "slope": 0.499727,
+      "intercept": 3.002455,
+      "r_squared": 0.666324
+    },
+    "4": {
+      "slope": 0.499909,
+      "intercept": 3.001727,
+      "r_squared": 0.666707
+    }
+  },
+  "altered_claim_rejected": true,
+  "sha256": "881cd9b7b59e1a609c532f63dbe834eac0afd166d1618ffae9fb74502aea51e0"
+}
